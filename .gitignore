@@ -4,3 +4,6 @@ __pycache__/
 .env
 *.pyc
 .vscode/
+
+executed/
+.venv-ci/
