@@ -47,7 +47,7 @@ Implementar un flujo de procesamiento y análisis de datos utilizando Python, Mo
 - [x] Fase 2 – Definición del esquema.
 - [x] Fase 3 – Generación de datos aleatorios.
 - [x] Fase 4 – Proceso ETL.
-- [ ] Fase 5 – Carga de datos en MongoDB.
+- [x] Fase 5 – Carga de datos en MongoDB.
 - [ ] Fase 6 – Visualización de datos.
 - [ ] Integración continua con Jenkins.
 
@@ -129,3 +129,38 @@ Pandas y NumPy.
 ### Evidencia del tercer commit
 
 ![Tercer commit](git/3er_commit.png)
+
+### Fase 5 - Carga de datos en MongoDB
+
+Se implementó la conexión con MongoDB mediante
+PyMongo y se almacenaron los registros procesados
+en una base de datos NoSQL.
+
+| Característica | Resultado |
+|---|---|
+| Servidor | localhost |
+| Puerto | 27017 |
+| Base de datos | SaludDigital_2026 |
+| Colección | pacientes |
+| Documentos almacenados | COMPLETAR |
+| Índice único | id_paciente |
+
+#### Actividades realizadas
+
+- Conexión con MongoDB.
+- Creación de la base de datos.
+- Creación de la colección pacientes.
+- Inserción de documentos por lotes.
+- Validación de registros almacenados.
+- Consultas de agregación.
+- Verificación mediante MongoDB Compass.
+
+**Notebook:** [5_Loading_MongoDB.ipynb](scripts/5_Loading_MongoDB.ipynb)
+
+#### Evidencia de MongoDB
+
+![MongoDB Compass](database/fase5_mongodb.png)
+
+### Evidencia del cuarto commit
+
+![Cuarto commit](git/4to_commit.png)
