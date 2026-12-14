@@ -45,7 +45,7 @@ Implementar un flujo de procesamiento y análisis de datos utilizando Python, Mo
 
 - [x] Fase 1 – Creación de carpetas.
 - [x] Fase 2 – Definición del esquema.
-- [ ] Fase 3 – Generación de datos aleatorios.
+- [x] Fase 3 – Generación de datos aleatorios.
 - [ ] Fase 4 – Proceso ETL.
 - [ ] Fase 5 – Carga de datos en MongoDB.
 - [ ] Fase 6 – Visualización de datos.
@@ -68,3 +68,28 @@ la estructura del conjunto de datos de pacientes.
 ### Evidencia del primer commit
 
 ![Primer commit](git/1er_commit.png)
+
+### Fase 3 - Generación de datos aleatorios
+
+Se generaron 100 000 registros sintéticos de
+pacientes utilizando Python, Pandas y NumPy.
+
+El conjunto de datos incluye valores nulos,
+duplicados, fechas inválidas, edades inconsistentes
+y montos negativos para simular problemas reales
+de calidad de información.
+
+| Característica | Cantidad |
+|---|---:|
+| Registros generados | 100000 |
+| Columnas | 8 |
+| Distritos | 10 |
+| Servicios médicos | 10 |
+
+**Dataset:** [pacientes.csv](data/pacientes.csv)
+
+**Notebook:** [3_Generar_Data_Turismo.ipynb](scripts/3_Generar_Data_Turismo.ipynb)
+
+### Evidencia del segundo commit
+
+![Segundo commit](git/2do_commit.png)
