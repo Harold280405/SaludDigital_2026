@@ -44,7 +44,7 @@ Implementar un flujo de procesamiento y análisis de datos utilizando Python, Mo
 ## 🚀 Fases del proyecto
 
 - [x] Fase 1 – Creación de carpetas.
-- [ ] Fase 2 – Definición del esquema.
+- [x] Fase 2 – Definición del esquema.
 - [ ] Fase 3 – Generación de datos aleatorios.
 - [ ] Fase 4 – Proceso ETL.
 - [ ] Fase 5 – Carga de datos en MongoDB.
@@ -54,3 +54,17 @@ Implementar un flujo de procesamiento y análisis de datos utilizando Python, Mo
 ## 📊 Resultados
 
 Proyecto en desarrollo. Los resultados serán incorporados conforme se completen las fases correspondientes.
+
+### Fase 2 - Definición del esquema
+
+Se generó el archivo base.csv con ocho atributos
+y dos registros de referencia para establecer
+la estructura del conjunto de datos de pacientes.
+
+**Archivo generado:** [base.csv](data/base.csv)
+
+**Notebook:** [2_Crear_Estructura.ipynb](scripts/2_Crear_Estructura.ipynb)
+
+### Evidencia del primer commit
+
+![Primer commit](git/1er_commit.png)
