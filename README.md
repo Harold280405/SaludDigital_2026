@@ -1,0 +1,56 @@
+# 🏥 SaludDigital_2026
+
+## Proyecto Big Data – Análisis de Pacientes y Servicios Médicos
+
+### 🎓 Datos académicos
+
+- **Universidad:** Universidad Nacional de Cajamarca
+- **Escuela Profesional:** Ingeniería de Sistemas
+- **Curso:** Tópicos Especiales en Inteligencia de Negocios
+- **Autor:** Robert Harol Saucedo Salazar
+- **Docente:** Jaime Llanos Bardales
+- **Semestre:** 2026-II
+
+## 📋 Descripción del proyecto
+
+El presente proyecto desarrolla un prototipo funcional de análisis de datos para el Centro Médico Bienestar 2026, aplicando herramientas de Big Data para la generación, limpieza, almacenamiento y visualización de información de pacientes y servicios médicos.
+
+## 🎯 Objetivo general
+
+Implementar un flujo de procesamiento y análisis de datos utilizando Python, MongoDB, GitHub y Jenkins para facilitar la toma de decisiones en el sector salud.
+
+## 🛠️ Tecnologías utilizadas
+
+- Python
+- Visual Studio Code
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- MongoDB
+- Git
+- GitHub
+- Jenkins
+
+## 📂 Estructura del proyecto
+
+- `data/`: Archivos CSV originales.
+- `database/`: Datos procesados y limpios.
+- `reports/`: Reportes y visualizaciones.
+- `ci/`: Evidencias de integración continua.
+- `git/`: Evidencias de control de versiones.
+- `scripts/`: Notebooks de procesamiento.
+
+## 🚀 Fases del proyecto
+
+- [x] Fase 1 – Creación de carpetas.
+- [ ] Fase 2 – Definición del esquema.
+- [ ] Fase 3 – Generación de datos aleatorios.
+- [ ] Fase 4 – Proceso ETL.
+- [ ] Fase 5 – Carga de datos en MongoDB.
+- [ ] Fase 6 – Visualización de datos.
+- [ ] Integración continua con Jenkins.
+
+## 📊 Resultados
+
+Proyecto en desarrollo. Los resultados serán incorporados conforme se completen las fases correspondientes.
