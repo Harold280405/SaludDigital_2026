@@ -46,7 +46,7 @@ Implementar un flujo de procesamiento y análisis de datos utilizando Python, Mo
 - [x] Fase 1 – Creación de carpetas.
 - [x] Fase 2 – Definición del esquema.
 - [x] Fase 3 – Generación de datos aleatorios.
-- [ ] Fase 4 – Proceso ETL.
+- [x] Fase 4 – Proceso ETL.
 - [ ] Fase 5 – Carga de datos en MongoDB.
 - [ ] Fase 6 – Visualización de datos.
 - [ ] Integración continua con Jenkins.
@@ -93,3 +93,39 @@ de calidad de información.
 ### Evidencia del segundo commit
 
 ![Segundo commit](git/2do_commit.png)
+
+### Fase 4 - Proceso ETL
+
+Se implementó un proceso de extracción,
+transformación y carga utilizando Python,
+Pandas y NumPy.
+
+#### Actividades realizadas
+
+- Extracción de los 100 000 registros originales.
+- Eliminación de registros duplicados.
+- Tratamiento de valores nulos.
+- Normalización de campos de texto.
+- Validación de edades y montos.
+- Estandarización de fechas.
+- Validación de tipos de datos.
+- Generación del archivo limpio.
+
+#### Resultados
+
+| Indicador | Resultado |
+|---|---:|
+| Registros originales | 100000 |
+| Registros limpios | COMPLETAR |
+| Registros eliminados | COMPLETAR |
+| Valores nulos finales | 0 |
+| Duplicados finales | 0 |
+| Columnas | 8 |
+
+**Archivo generado:** [pacientes_clean.csv](database/pacientes_clean.csv)
+
+**Notebook:** [4_Proceso_ETL.ipynb](scripts/4_Proceso_ETL.ipynb)
+
+### Evidencia del tercer commit
+
+![Tercer commit](git/3er_commit.png)
