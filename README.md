@@ -198,3 +198,45 @@ pacientes atendidos por servicio médico.
 ### Evidencia del quinto commit
 
 ![Quinto commit](git/5to_commit.png)
+
+## Fase 7 - Integración continua con Jenkins
+
+Se configuró un pipeline de integración continua
+mediante Jenkins y GitHub.
+
+### Resultados obtenidos
+
+- Creación del Job SaludDigital_2026.
+- Configuración del repositorio GitHub.
+- Conexión y autenticación exitosa.
+- Descarga correcta del código fuente.
+- Implementación del Jenkinsfile.
+- Implementación del orquestador main.py.
+
+### Evidencias
+
+![Creación del Job](ci/job_jenkins1.png)
+
+![Configuración GitHub](ci/job_jenkins2.png)
+
+![Configuración Jenkins](ci/job_jenkins3.png)
+
+## Limitaciones
+
+La ejecución completa del pipeline quedó pendiente
+debido a la configuración del ejecutable Python
+en el entorno de Jenkins.
+
+## Conclusiones generales
+
+Se implementó un flujo de procesamiento de datos
+para el Centro Médico Bienestar 2026, integrando
+Python, Pandas, NumPy, MongoDB y Matplotlib.
+
+Se generaron 100 000 registros sintéticos, se aplicó
+un proceso ETL, se almacenaron los datos limpios
+en MongoDB y se generaron cuatro reportes analíticos.
+
+Se utilizó Git y GitHub para el control de versiones
+y se implementó la configuración de integración
+continua mediante Jenkins.
