@@ -48,7 +48,7 @@ Implementar un flujo de procesamiento y análisis de datos utilizando Python, Mo
 - [x] Fase 3 – Generación de datos aleatorios.
 - [x] Fase 4 – Proceso ETL.
 - [x] Fase 5 – Carga de datos en MongoDB.
-- [ ] Fase 6 – Visualización de datos.
+ [x] Fase 6 – Visualización de datos.
 - [ ] Integración continua con Jenkins.
 
 ## 📊 Resultados
@@ -164,3 +164,37 @@ en una base de datos NoSQL.
 ### Evidencia del cuarto commit
 
 ![Cuarto commit](git/4to_commit.png)
+
+### Fase 6 - Reportes y visualización de datos
+
+Se generaron cuatro reportes analíticos a partir
+de los documentos almacenados en MongoDB,
+utilizando Pandas y Matplotlib.
+
+#### Reporte 1 - Pacientes atendidos por servicio
+
+![Pacientes por servicio](reports/pacientes_atendidos_por_servicio.png)
+
+#### Reporte 2 - Distribución por sexo
+
+![Distribución por sexo](reports/distribución_por_sexo.png)
+
+#### Reporte 3 - Distribución de edades
+
+![Distribución de edades](reports/distribución_de_edades.png)
+
+#### Reporte 4 - Promedio de montos por distrito
+
+![Promedio de montos](reports/promedio_de_montos_por_distrito.png)
+
+#### Visualización interactiva
+
+Se incorporó un filtro por distrito mediante
+ipywidgets para actualizar el análisis de
+pacientes atendidos por servicio médico.
+
+**Notebook:** [6_Reportes.ipynb](scripts/6_Reportes.ipynb)
+
+### Evidencia del quinto commit
+
+![Quinto commit](git/5to_commit.png)
